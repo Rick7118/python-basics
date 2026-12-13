@@ -15,7 +15,7 @@ is_big_bill = total_bill > 1000
 
 nickname = None
 
-
+# 5 & 6. Print all results using f-strings
 print(f"\nUsername: {user_name}")
 print(f"First character: {user_name[0]}, Last character: {user_name[-1]}, Length: {len(user_name)}")
 print(f"Amount per person: ₹{amount_per_person:.2f}")
